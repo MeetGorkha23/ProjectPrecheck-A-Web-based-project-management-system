@@ -1,0 +1,2 @@
+# ProjectPrecheck-A-Web-based-project-management-system
+ProjectPrecheck is a web platform that helps final-year students find out how ready their project is before presenting it. The system gives a readiness score out of 100, shows its risks and recommendations, and builds a weekly roadmap. Students update and resubmit, and each resubmission creates a new version with the full review history kept.
